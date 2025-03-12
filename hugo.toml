@@ -1,0 +1,51 @@
+baseURL = "https://prateekdagur.com/"
+languageCode = "en-GB"
+title = "Prateek Dagur - Senior Software Engineer"
+theme = "typo"
+
+[params]
+name = "Prateek Dagur"
+description = "Senior Software Engineer. Still learning, still building, still excited about the possibilities of technology. Let's connect and create."
+showFooter = true
+footerContent = "&copy; 2025 Prateek Dagur"
+
+homeIntroTitle = "Hi!"
+homeIntroContent = """
+I'm a Senior Software Engineer. I build software that works beautifully for people. Want software that’s polished and simply works? I build reliable, efficient systems.
+
+I focus on creating software that’s fast, reliable, and feels effortless to use. Think seamless performance, user-friendly experiences, and no wasted resources. I use smart, efficient methods – from concept to code – to ensure your software runs flawlessly and provides a great user experience.
+
+Let's discuss your project by email. No meetings, just focused progress. If you value reliable, high-performing, and well-designed software, get in touch.
+"""
+
+# homeCollectionTitle = 'Lists'
+# homeCollection = 'lists'
+
+paginationSize = 20
+listSummaries = true
+listDateFormat = '2 Jan 2006'
+singleDateFormat = '2 January 2006'
+
+[[params.social]]
+name = "email"
+url = "mailto:hi@prateekdagur.com"
+
+[[params.menu]]
+name = "home"
+url = "/"
+
+[[params.menu]]
+name = "work"
+url = "/work"
+
+[[params.menu]]
+name = "lists"
+url = "/lists"
+
+# [[params.menu]]
+# name = "tags"
+# url = "/tags"
+
+[[params.menu]]
+name = "contact"
+url = "/contact"

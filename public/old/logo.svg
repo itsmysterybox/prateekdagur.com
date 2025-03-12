@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg width="98.362" height="80" viewBox="0 0 98.362 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g id="Group" transform="translate(0 0)">
+    <g fill="#FFFFFF" fill-rule="evenodd" transform="translate(49.181 0)">
+      <path id="Triangle" d="M49.1811 49.1811L0 39.9999L39.9999 0L49.1811 49.1811Z" />
+      <path d="M48.1973 43.911L49.1811 49.1811L43.911 48.1973L5.9587 41.1123L0 39.9999L4.28622 35.7137L35.7137 4.28623L39.9999 0L41.1123 5.95869L48.1973 43.911ZM42.9272 42.9272L10.2449 36.8261L36.8261 10.2449L42.9272 42.9272Z" fill="#000000" fill-rule="evenodd" />
+    </g>
+    <g fill="#FFFFFF" fill-rule="evenodd" transform="translate(0 30.819)">
+      <path id="Triangle" d="M0 0L49.1811 9.18113L9.18114 49.1811L0 0Z" />
+      <path d="M0.98381 5.27003L8.06877 43.2224L9.18114 49.1811L13.4674 44.8949L44.8949 13.4674L49.1811 9.18113L43.2224 8.06876L5.27003 0.98381L0 0L0.98381 5.27003ZM6.25385 6.25385L12.355 38.9362L38.9362 12.355L6.25385 6.25385Z" fill="#000000" fill-rule="evenodd" />
+    </g>
+  </g>
+</svg>
