@@ -1,5 +1,5 @@
 +++
-title = "Contact Me"
+title = "Contact"
 hidePagination = true
 hideBackToTop = true
 description = "Need to discuss software auditing or fresh ideas? Contact Prateek Dagur to discuss your project and how I can help."

@@ -1,5 +1,5 @@
 +++
-title = "My Services"
+title = "Services"
 hidePagination = true
 description = "Need a software audit or fresh business ideas? Discover my professional services. As a Software Auditor and Idea Consultant, I help businesses improve efficiency and innovate for growth."
 +++

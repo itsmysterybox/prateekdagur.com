@@ -1,5 +1,5 @@
 +++
-title = "About Me"
+title = "About"
 hidePagination = true
 description = "Meet Prateek, a Software Auditor and Idea Consultant. Discover my background and approach to helping businesses like yours improve software and generate fresh, effective ideas."
 +++
