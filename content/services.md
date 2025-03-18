@@ -1,7 +1,6 @@
 +++
 title = "My Services"
 hidePagination = true
-hideBackToTop = true
 description = "Need a software audit or fresh business ideas? Discover my professional services. As a Software Auditor and Idea Consultant, I help businesses improve efficiency and innovate for growth."
 +++
 
@@ -28,3 +27,5 @@ I offer expert audit and consultation services to optimise your website and app 
 ## Idea Consultation Service
 
 - **Strategic Idea Consultation:** Get dedicated idea consultation for any business challenge, not just websites and apps. Whether you're starting a new venture, choosing between business ideas, or seeking strategic direction, I can help. Receive research-backed insights and detailed reports to inform your decisions and drive your business forward. From brainstorming marketing campaigns to even helping you name your cat, I can bring a fresh, creative approach to your challenges. Let's brainstorm, analyse, and strategise to unlock your business potential.
+
+[Contact me](/contact)

@@ -1,7 +1,6 @@
 +++
 title = "About Me"
 hidePagination = true
-hideBackToTop = true
 description = "Meet Prateek, a Software Auditor and Idea Consultant. Discover my background and approach to helping businesses like yours improve software and generate fresh, effective ideas."
 +++
 
@@ -11,4 +10,4 @@ But I realised my skills could be used in a broader way. I discovered a knack fo
 
 That's why I became a Software Auditor and Idea Consultant. I combine my technical background with a creative mindset to offer expert website and app audits and strategic idea consultations. I believe in clear communication and efficient processes, which is why I deliver all my services via email. This allows for focused, thoughtful analysis and documented, actionable results for my clients.
 
-My goal is simple: to help you create a website or app that not only looks good but also _performs_ brilliantly and truly serves your users and your business objectives. Let's work together to make your digital presence a resounding success.
+My goal is simple: to help you create a website or app that not only looks good but also _performs_ brilliantly and truly serves your users and your business objectives. [Let's work together](/contact) to make your digital presence a resounding success.
