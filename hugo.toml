@@ -37,6 +37,10 @@ name = "home"
 url = "/"
 
 [[params.menu]]
+name = "services"
+url = "/services"
+
+[[params.menu]]
 name = "work"
 url = "/work"
 
@@ -44,9 +48,9 @@ url = "/work"
 name = "lists"
 url = "/lists"
 
-# [[params.menu]]
-# name = "tags"
-# url = "/tags"
+[[params.menu]]
+name = "about"
+url = "/about"
 
 [[params.menu]]
 name = "contact"
