@@ -2,9 +2,9 @@
 title = "Contact"
 hidePagination = true
 hideBackToTop = true
-description = "Looking for efficient software? Contact Prateek Dagur to discuss your project and how I can help."
+description = "Need to discuss software auditing or fresh ideas? Contact Prateek Dagur to discuss your project and how I can help."
 +++
 
-To ensure I can dedicate my full attention to your projects and provide clear, documented communication, I use good old email. This allows me to manage enquiries effectively and respond thoughtfully. You won't find me on social media or available for phone or video calls. Email me with your enquiry, and I'll get back to you as soon as possible.
+I primarily conduct all consultations and audits via email to ensure focused, efficient, and well-documented communication. This allows for thoughtful responses and provides you with clear, written records of all insights and recommendations. Please feel free to reach out with your questions or project enquiries, and I'll get back to you as soon as possible.
 
 [hi@prateekdagur.com](mailto:hi@prateekdagur.com)

@@ -9,6 +9,8 @@ autonumber = true
 
 This page outlines the tools I use in my daily workflow. I prioritise efficiency, minimalism, and open source solutions. My setup is heavily Linux-centric and reflects a preference for text-based workflows and lightweight tools. This list is always evolving, especially as I delve into new areas of technology.
 
+**Note:** While I now help businesses with audits and ideas, I still enjoy coding and building things! This page lists some of the tools I continue to use in personal projects.
+
 ---
 
 ## Core Tools
@@ -64,7 +66,7 @@ This page outlines the tools I use in my daily workflow. I prioritise efficiency
 - **Caching:**
   - **SQLite or Redis:** Depending on project needs, using either SQLite or Redis for caching.
 - **API Testing:**
-  - **Curl:** Curl with jq for API testing needs. Firefox has option in their developer tools to copy network requests as curl commands.
+  - **Curl:** Curl with jq for API testing needs.
   - **Browser Developer Tools:** Often sufficient for simple API interactions. Generally prefer to avoid dedicated API testing tools if possible.
   - **Postman (Past):** Used in the past for API testing.
 - **Testing & Debugging:**
@@ -100,13 +102,13 @@ This page outlines the tools I use in my daily workflow. I prioritise efficiency
 - **Operating System (Servers):**
   - **Ubuntu Server:** My chosen OS for server deployments due to its stability and community support.
 
-While my current projects often favour simpler deployments, I am aware of and considering more complex DevOps tools for future needs, particularly for projects requiring scalability and containerisation. These include:
+While my current projects often favour simpler deployments, I have more complex DevOps tools for complex needs, particularly for projects requiring scalability and containerisation. These include:
 
 - **Ansible:** For configuration management when server setup becomes more complex.
 - **Docker & Docker Compose:** For containerisation, especially relevant for my upcoming search engine project and potentially for isolating services in the future.
 - **Kubernetes:** Considered for orchestration if project scale demands it, though currently not in my primary workflow.
 - **CI/CD (Jenkins, GitHub Actions):** Exploring options for automating build and deployment pipelines as project complexity increases.
-- **Cloud Platforms (AWS, Azure, GCP):** Aware of cloud platforms, but currently prefer self-hosting for most projects. Cloud platforms might be evaluated if scalability or specific managed services become necessary.
+- **Cloud Platforms (AWS, Azure, GCP):** I currently prefer self-hosting for most projects. But available if scalability or specific managed services become necessary.
 
 ## Productivity & Utilities
 

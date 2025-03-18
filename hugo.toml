@@ -1,6 +1,6 @@
 baseURL = "https://prateekdagur.com/"
 languageCode = "en-GB"
-title = "Prateek Dagur - Senior Software Engineer"
+title = "Prateek Dagur - Software Auditor & Idea Consultant"
 theme = "typo"
 
 [params]
@@ -9,13 +9,15 @@ description = "Senior Software Engineer. Still learning, still building, still e
 showFooter = true
 footerContent = "&copy; 2025 Prateek Dagur"
 
-homeIntroTitle = "Hi!"
+homeIntroTitle = "Is Your Website or App Working Hard Enough for Your Business?"
 homeIntroContent = """
-I'm a Senior Software Engineer. I build software that works beautifully for people. Want software that’s polished and simply works? I build reliable, efficient systems.
+Unlock innovative solutions and expert insights with strategic website and app audits and idea consultations.
 
-I focus on creating software that’s fast, reliable, and feels effortless to use. Think seamless performance, user-friendly experiences, and no wasted resources. I use smart, efficient methods – from concept to code – to ensure your software runs flawlessly and provides a great user experience.
+You've got a website or app – that's a start. But is it truly working for you? Are you missing out on opportunities to engage more customers, improve user experience, and drive growth?
 
-Let's discuss your project by email. No meetings, just focused progress. If you value reliable, high-performing, and well-designed software, get in touch.
+I'm Prateek Dagur, your Software Auditor and Idea Consultant. I provide expert website and app audits and idea consultations designed to help you optimise your website and app so they truly work for your users and your business. Let me help you achieve seamless performance, user-friendly experiences, and efficient online systems.
+
+[Contact me](/contact) and let's brainstorm some ideas together.
 """
 
 # homeCollectionTitle = 'Lists'

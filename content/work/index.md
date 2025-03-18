@@ -9,7 +9,7 @@ description = "Explore my experience, skills, and projects."
 
 ### Search Engine (In Development)
 
-**Vision:** Building a unique search engine powered by the world's largest structured knowledge base.
+**Vision:** Building a unique search engine. A better way to find things.
 
 **Technology Stack:** Python, Go, Information Retrieval, Indexing, Ranking (TF-IDF, BM25), Query Processing, Data Structures & Algorithms, Vector Databases.
 
