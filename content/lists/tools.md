@@ -9,8 +9,6 @@ autonumber = true
 
 This page outlines the tools I use in my daily workflow. I prioritise efficiency, minimalism, and open source solutions. My setup is heavily Linux-centric and reflects a preference for text-based workflows and lightweight tools. This list is always evolving, especially as I delve into new areas of technology.
 
-**Note:** While I now help businesses with audits and ideas, I still enjoy coding and building things! This page lists some of the tools I continue to use in personal projects.
-
 ---
 
 ## Core Tools

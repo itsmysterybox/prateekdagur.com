@@ -1,31 +1,37 @@
 +++
 title = "Services"
 hidePagination = true
-description = "Need a software audit or fresh business ideas? Discover my professional services. As a Software Auditor and Idea Consultant, I help businesses improve efficiency and innovate for growth."
+description = "Offering web and app development, design, audits, and idea consultations. Let's discuss your project and how I can assist."
 +++
 
-I offer expert audit and consultation services to optimise your website and app and drive business success.
+Got a website, app, or software project that needs some attention? I offer a range of services to help you get where you want to be. Whether you're starting from scratch, need to improve something existing, or just want to bounce some ideas around, I can probably lend a hand. I focus on building solid, efficient solutions that work well and are easy to maintain.
 
-## Website Audit Services
+## Custom Web & App Development
 
-- **Website User Experience Audit:** Enhance user satisfaction and engagement by improving website navigation and flow.
-- **Website Performance Audit:** Optimise website speed and technical efficiency for better user experience and search engine ranking.
-- **Website Design and Usability Audit:** Ensure an engaging, professional, and easy-to-navigate website design.
-- **Website Accessibility Audit:** Make your website inclusive and compliant with accessibility standards.
-- **Website SEO Audit:** Improve website visibility in search results with SEO analysis.
-- **Comprehensive Website Audit:** Holistic website assessment covering UX, performance, design, accessibility, and SEO.
+- Need a website or web application built? I can create it for you, tailored to what you actually need.
+- I handle the whole process, from figuring out what you need and designing it, to writing the code and getting it live.
+- My priority is to build things that are efficient, reliable, and straightforward to update down the line. I aim for practical solutions, not over-engineered ones.
+- I'm comfortable with various web technologies – front-end and back-end – and will choose the right tools for the job.
 
-## App Audit Services
+## Website & App Design
 
-- **App User Experience Audit:** Improve app user engagement and satisfaction through enhanced UI and navigation.
-- **App Performance Audit:** Optimise app speed and responsiveness for a smooth user experience.
-- **App Design and Usability Audit:** Ensure an intuitive, appealing, and user-friendly app design.
-- **App Accessibility Audit:** Make your app accessible to all users, meeting accessibility guidelines.
-- **App Store Optimisation (ASO) Audit:** Increase app discoverability and organic downloads through ASO analysis.
-- **Comprehensive App Audit:** Full app evaluation covering UX, performance, design, accessibility, and ASO.
+- Think your website or app design could be better? I can help make it more user-friendly and look good too.
+- I focus on making designs that are easy and pleasant for people to use. It's not just about looking fancy; it's about making things work well for your users.
+- Designs will work properly on different devices (phones, tablets, computers) and be accessible to as many people as possible.
+- The goal is to make your website or app clear, easy to navigate, and actually helpful for the people using it.
 
-## Idea Consultation Service
+## Performance & Efficiency Audits
 
-- **Strategic Idea Consultation:** Get dedicated idea consultation for any business challenge, not just websites and apps. Whether you're starting a new venture, choosing between business ideas, or seeking strategic direction, I can help. Receive research-backed insights and detailed reports to inform your decisions and drive your business forward. From brainstorming marketing campaigns to even helping you name your cat, I can bring a fresh, creative approach to your challenges. Let's brainstorm, analyse, and strategise to unlock your business potential.
+- Wondering if your website or app is running as fast and smoothly as it should? I can take a look under the hood and see if there are any bottlenecks.
+- I'll check things like page speed, how well the code is written, and if the user experience is as good as it could be.
+- I'll give you clear, actionable advice on how to improve things – practical steps, not just vague suggestions. I'm all about making things more efficient without making them overly complicated.
+- Let's make sure your website or app is quick, responsive, and does its job well.
 
-[Contact me](/contact)
+## Idea & Venture Consultation
+
+- Got an idea for a website, app, or something else software-related? Or maybe you're thinking about a new project or venture? Let's chat it through.
+- I can help you think through your ideas from both a technical and practical point of view.
+- I can offer advice to help you clarify your thinking, spot potential problems early on, and figure out a sensible way to move forward.
+- Whether it's a big new venture or just wanting to improve how you do things online, feel free to get in touch and we can have a discussion.
+
+Want to talk about your project or how I can help? [Contact me](/contact) and let's have a chat.

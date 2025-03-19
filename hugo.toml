@@ -1,21 +1,21 @@
 baseURL = "https://prateekdagur.com/"
 languageCode = "en-GB"
-title = "Prateek Dagur - Software Auditor & Idea Consultant"
+title = "Prateek Dagur - Software Engineer"
 theme = "typo"
 
 [params]
 name = "Prateek Dagur"
-description = "Software Auditor & Idea Consultant. Still learning, still building, still excited about the possibilities of technology. Let's connect and create."
+description = "Software engineer skilled in design, coding, testing, and optimisation. Need a new website, app improvement, or expert advice? Get in touch!"
 showFooter = true
 footerContent = "&copy; 2025 Prateek Dagur"
 
-homeIntroTitle = "Is Your Website or App Working Hard Enough for Your Business?"
+homeIntroTitle = "Hi!"
 homeIntroContent = """
-You've got a website or app – that's a start. But is it truly working for you? Are you missing out on opportunities to engage more customers, improve user experience, and drive growth?
+I'm Prateek Dagur, a software engineer who loves to build things and make them better. From websites and apps to complex software systems, I enjoy tackling technical challenges and crafting effective solutions.
 
-I'm Prateek Dagur, your Software Auditor and Idea Consultant. I provide expert website and app audits and idea consultations designed to help you optimise your website and app so they truly work for your users and your business. Let me help you achieve seamless performance, user-friendly experiences, and efficient online systems.
+My skills span the full software development lifecycle – from initial concept and design to coding, testing, and optimisation. Whether you need a new project built from scratch, an existing system improved, or just some expert technical advice, I'm here to help.
 
-[Contact me](/contact) and let's brainstorm some ideas together.
+Curious to learn more? [Contact me](/contact) and let's chat about your project.
 """
 
 # homeCollectionTitle = 'Lists'
@@ -45,10 +45,6 @@ url = "/work"
 [[params.menu]]
 name = "lists"
 url = "/lists"
-
-[[params.menu]]
-name = "about"
-url = "/about"
 
 [[params.menu]]
 name = "contact"
