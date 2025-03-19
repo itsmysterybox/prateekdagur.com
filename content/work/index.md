@@ -47,4 +47,4 @@ A social and novel cataloguing website.
 
 Surshyam Gaushala approached me to develop a desktop application to simplify their donation receipt process. As a non-profit organisation relying on community support, they were facing challenges with manual receipt generation, tracking donations, and providing timely acknowledgements to donors. The app allows shelter staff to quickly generate and email digital receipts to donors upon receiving donations (cash, card, or in-kind).
 
-![Receipt Screeshot](/images/receipt.jpg#small)
+![Receipt Screenshot](/images/receipt.jpg#small)
