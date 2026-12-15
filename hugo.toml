@@ -7,7 +7,7 @@ theme = "typo"
 name = "Prateek Dagur"
 description = "Software engineer skilled in design, coding, testing, and optimisation. Need a new website, app improvement, or expert advice? Get in touch!"
 showFooter = true
-footerContent = "&copy; 2025 Prateek Dagur"
+footerContent = "&copy; Prateek Dagur"
 
 homeIntroTitle = "Hi!"
 homeIntroContent = """
