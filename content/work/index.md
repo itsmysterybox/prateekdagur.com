@@ -2,49 +2,45 @@
 title = "Work"
 autonumber = true
 hidePagination = true
-description = "Explore my experience, skills, and projects."
+description = "What I'm building, creative experiments, and selected past work."
 +++
 
-## Personal
+## Currently Building
 
-### Search Engine (In Development)
+### Dhi (In development)
 
-**Vision:** Building a unique search engine. A better way to find things.
+I’m building Dhi, an open-source CMS that brings **publishing and structured content together**. Launch a publication with built-in themes, define custom content schemas with fields and relationships, or deliver content to your own frontend through REST and GraphQL APIs.
 
-**Technology Stack:** Python, Go, Information Retrieval, Indexing, Ranking (TF-IDF, BM25), Query Processing, Data Structures & Algorithms, Vector Databases.
+[Visit Dhi](https://getdhi.tech)
 
-### Creative Programming Language (Planned)
+**Built with:** Go, Svelte, PostgreSQL.
 
-A compiled programming language to generate creative art.
+## Research
+
+### Machine Learning
+
+Exploring efficient language models. In early experiments, my 5M-parameter model achieved better prediction quality than a standard model of the same size. Compared with a 10M-parameter model, it used less peak GPU memory and produced the first token faster, while coming close in prediction quality.
+
+I’m investigating whether these advantages hold at larger scales.
+
+### Number Theory
+
+Investigating and writing algorithms for prime numbers, Mersenne primes, and perfect numbers.
+
+## For Fun
 
 ### Creative Coding in Go
 
-My initial creative coding experiment using Go! The magic of simple mathematics and algorithms.
+Experiments with mathematics and algorithms to generate images in Go.
 
 ![Generated Images](/images/go-cc.png#small)
 
-## Clients
-
-### Novelbond (In Development)
-
-A social and novel cataloguing website.
+## Past Client Work
 
 ### Konila Webnovels
 
-**Building the Fastest Webnovel Translation Platform**
+A webnovel translation platform I built for a client, with subscriptions, role-based access, comments, and administration tools.
 
 [Visit Konila](https://konila.com)
 
-**Goal:** To bring the best webnovels from around the world to English readers, offering a constantly growing library of translated stories.
-
-**Features:** User Authentication & Authorisation, Subscription Management, Role-Based Access Control (RBAC), Comment System, Administrative & User Panels.
-
-**Technology Stack:** Go, HTML5, Tailwind CSS, Vanilla JavaScript, SQLite3, PostgreSQL, Linux.
-
-![Konila Screenshot](/images/konila.png#small)
-
-### Surshyam Receipt App
-
-Surshyam Gaushala approached me to develop a desktop application to simplify their donation receipt process. As a non-profit organisation relying on community support, they were facing challenges with manual receipt generation, tracking donations, and providing timely acknowledgements to donors. The app allows shelter staff to quickly generate and email digital receipts to donors upon receiving donations (cash, card, or in-kind).
-
-![Receipt Screenshot](/images/receipt.jpg#small)
+**Built with:** Go, SQLite, PostgreSQL.
