@@ -34,10 +34,6 @@ This is a list of films, dramas, documentaries, and even the occasional YouTube 
 
 | Title                          | Language |
 | ------------------------------ | -------- |
-| Peaky Blinders                 | English  |
-| Welcome to Waikiki             | Korean   |
-| Money Heist (La Casa de Papel) | Spanish  |
-| Suits (Seasons 1 & 2)          | English  |
 | My Sweet Mobster               | Korean   |
 | The Atypical Family            | Korean   |
 | Queen of Tears                 | Korean   |
@@ -52,7 +48,6 @@ Nothing's coming to mind at the moment.
 
 | Channel Name               | Language |
 | -------------------------- | -------- |
-| Kurzgesagt – In a Nutshell | English  |
 | Veritasium                 | English  |
 | melodysheep                | English  |
 | Tsoding Daily              | English  |
