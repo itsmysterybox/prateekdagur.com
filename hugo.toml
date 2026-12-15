@@ -27,6 +27,10 @@ listDateFormat = '2 Jan 2006'
 singleDateFormat = '2 January 2006'
 
 [[params.social]]
+name = "github"
+url = "https://github.com/itsmysterybox"
+
+[[params.social]]
 name = "email"
 url = "mailto:hi@prateekdagur.com"
 
