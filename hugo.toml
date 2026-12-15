@@ -1,21 +1,21 @@
 baseURL = "https://prateekdagur.com/"
 languageCode = "en-GB"
-title = "Prateek Dagur - Software Engineer"
+title = "Prateek Dagur - Sr Software Engineer"
 theme = "typo"
 
 [params]
 name = "Prateek Dagur"
-description = "Software engineer skilled in design, coding, testing, and optimisation. Need a new website, app improvement, or expert advice? Get in touch!"
+description = "Sr software engineer building Dhi and doing machine learning research. Projects, experiments, and notes."
 showFooter = true
 footerContent = "&copy; Prateek Dagur"
 
 homeIntroTitle = "Hi!"
 homeIntroContent = """
-I'm Prateek Dagur, a software engineer who loves to build things and make them better. From websites and apps to complex software systems, I enjoy tackling technical challenges and crafting effective solutions.
+Hi, I’m Prateek Dagur.
 
-My skills span the full software development lifecycle – from initial concept and design to coding, testing, and optimisation. Whether you need a new project built from scratch, an existing system improved, or just some expert technical advice, I'm here to help.
+I’m a software engineer building [Dhi](https://getdhi.tech) and doing machine learning research.
 
-Curious to learn more? [Contact me](/contact) and let's chat about your project.
+This is where I share my projects, experiments, and what I’m learning along the way.
 """
 
 # homeCollectionTitle = 'Lists'
@@ -33,10 +33,6 @@ url = "mailto:hi@prateekdagur.com"
 [[params.menu]]
 name = "home"
 url = "/"
-
-[[params.menu]]
-name = "services"
-url = "/services"
 
 [[params.menu]]
 name = "work"
